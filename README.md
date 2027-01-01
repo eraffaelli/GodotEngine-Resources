@@ -1376,6 +1376,10 @@ Godot 2 :
 
 * [Top Down Shooter](https://www.youtube.com/channel/UCKPKhWnV2_LRU2y487-OhMw/videos)
 
+#### [Pack My Sprites](https://packmysprites.com/godot-4-directional-movement) (Text)
+
+* Four-direction movement and idle facing with AnimatedSprite2D in Godot 4 (includes a sample project)
+
 #### [Página Pessoal de Shin-NiL](https://shinnil.blogspot.com/) (Text)
 
 #### [Papai Game Maker](https://www.youtube.com/channel/UC9leBtpltYJIqyvPLDabGwg)
